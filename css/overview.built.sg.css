@@ -1,0 +1,24 @@
+@media (max-width: 1068px) {
+	.section-welcome .marquee .viewport-content {
+		row-gap: 91px;
+	}
+
+	.section-welcome .marquee {
+		padding-bottom: 69px;
+	}
+}
+
+@media (max-width: 734px) {
+	.section-welcome .marquee .viewport-content {
+		row-gap: 20px;
+	}
+
+	.section-welcome .marquee {
+		padding-bottom: 0;
+	}
+}
+/* END - FIX for SG two-line avail */
+
+.section-hearing-health .card-overlay {
+	font-size: 20px;
+}
